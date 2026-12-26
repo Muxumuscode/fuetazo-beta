@@ -88,6 +88,11 @@ what others reported and add a 👍 or a comment instead of repeating it.
 
 No GitHub account? Just tell the person who sent you this link.
 
+### Related projects
+- **[Game Studio in a Box](https://github.com/Muxumuscode/game-studio-in-a-box)**: a Godot 4 starter template for making a game with Claude Code. It
+  began inside this game's project.
+- More projects: [projects.maxmetrics.org](https://projects.maxmetrics.org)
+
 ---
 
 ## Español
@@ -159,3 +164,8 @@ juegas**. Una captura o un videíto ayuda mucho: lo puedes arrastrar dentro del 
 puedes ver lo que otros reportaron y darle 👍 o comentar en vez de repetirlo.
 
 ¿Sin cuenta de GitHub? Díselo a quien te mandó este enlace.
+
+### Proyectos relacionados
+- **[Game Studio in a Box](https://github.com/Muxumuscode/game-studio-in-a-box)**: una plantilla de Godot 4 para hacer un juego con Claude Code. Nació
+  dentro del proyecto de este juego. Está en inglés.
+- Más proyectos: [projects.maxmetrics.org](https://projects.maxmetrics.org) (en inglés)
