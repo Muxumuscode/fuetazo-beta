@@ -76,6 +76,12 @@ The first time you open the game it asks for **Español** or **English**; change
 **Opciones → Idioma / Language**. **La Libreta de Leo** (on the title screen and in the pause menu)
 explains the Dominican words, the people and how to fight each cuco.
 
+### How it's tested
+- **Simulated players** with different reaction times fight the enemies over and over (20 fights for each match-up), so "hard" is measured, not guessed.
+  They showed that a beginner still loses to one boss on Easy, which is what Story mode is for.
+- **Then a person plays it.** The numbers say if a fight is fair; only playing says if it is fun.
+- **And you.** This is a beta, and every report helps.
+
 ### Feedback
 👉 **[Open a report](https://github.com/Muxumuscode/fuetazo-beta/issues/new/choose)** and pick:
 - **🐞 Bug**: something broke, got stuck, looked wrong or crashed.
