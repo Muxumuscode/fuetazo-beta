@@ -10,7 +10,6 @@ Every brand, place and institution in the game is made up or a parody.
 
 **This is a beta: the first chapter (the Zona Colonial), about 10–15 minutes.** Thanks for testing!
 
-- ▶️ **Play in your browser, nothing to install: [muxumuscode.github.io/fuetazo-beta](https://muxumuscode.github.io/fuetazo-beta/)**
 - ⬇️ **Downloads: [latest release](https://github.com/Muxumuscode/fuetazo-beta/releases/latest)** (under "Assets")
 - 🐞 **Found a bug or have an idea? [Tell us here](https://github.com/Muxumuscode/fuetazo-beta/issues/new/choose)** (see "Feedback" below)
 
@@ -23,7 +22,6 @@ Every brand, place and institution in the game is made up or a parody.
 ### Which one do I download?
 | You play on | Download | |
 |---|---|---|
-| Any computer or phone, quickly | nothing: **[play in the browser](https://muxumuscode.github.io/fuetazo-beta/)** | keyboard, gamepad or touch |
 | Android phone, tablet or handheld (Thor, Odin, Retroid...) | `Fuetazo-<version>-android.apk` | touch controls or a controller |
 | Windows | `Fuetazo-<version>-windows.zip` | keyboard or gamepad |
 | Linux / Steam Deck / Legion Go (Linux) | `Fuetazo-<version>-linux.tar.gz` | |
@@ -63,7 +61,6 @@ We have not seen Fuetazo run on a handheld yet, so there is no regular download.
 `fuetazo/log.txt`. A failed run helps just as much. Please do not use the `portmaster.zip` attached to older releases.
 
 ### Updates: automatic
-- **Browser:** always the newest version.
 - **Android, Windows, Linux, Steam Deck:** the game **updates itself**. On the title screen it
   downloads the new version in the background ("Bajando la versión nueva…"), then asks you to restart
   (on Android: close it and open it again). After an update, the title shows what's new.
@@ -100,7 +97,6 @@ No GitHub account? Just tell the person who sent you this link.
 ### ¿Cuál descargo?
 | Juegas en | Descarga | |
 |---|---|---|
-| Cualquier computadora o teléfono, rapidito | nada: **[juega en el navegador](https://muxumuscode.github.io/fuetazo-beta/)** | teclado, control o táctil |
 | Teléfono, tablet o consola Android (Thor, Odin, Retroid...) | `Fuetazo-<versión>-android.apk` | controles táctiles o un control |
 | Windows | `Fuetazo-<versión>-windows.zip` | teclado o control |
 | Linux / Steam Deck / Legion Go (Linux) | `Fuetazo-<versión>-linux.tar.gz` | |
@@ -140,7 +136,6 @@ versión **[PortMaster TEST build 1](https://github.com/Muxumuscode/fuetazo-beta
 `fuetazo/log.txt`. Un intento fallido ayuda igual. Por favor no uses el `portmaster.zip` de versiones anteriores.
 
 ### Actualizaciones: automáticas
-- **Navegador:** siempre la versión más nueva.
 - **Android, Windows, Linux, Steam Deck:** el juego **se actualiza solo**. En la pantalla de inicio
   baja la versión nueva por detrás ("Bajando la versión nueva…") y te pide reiniciar (en Android:
   ciérralo y ábrelo otra vez). Después de actualizar, la pantalla de inicio te dice lo nuevo.
